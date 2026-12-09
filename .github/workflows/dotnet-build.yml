@@ -165,7 +165,7 @@ jobs:
       - name: Generate Code Coverage Report
         id: code-coverage
         if: ${{ !cancelled() && runner.os == 'Windows' }}
-        uses: danielpalme/ReportGenerator-GitHub-Action@70c37c4d588cff5bf9cf190830c6f01dfcfb884b # v5.6.1
+        uses: danielpalme/ReportGenerator-GitHub-Action@fd404d06b34ea07a99ad9bf691bfc0b2cb9fcdb4 # v5.6.3
         with:
           reports: ${{ runner.temp }}/**/coverage.cobertura.xml
           targetdir: ${{ runner.temp }}/CodeCoverage
